@@ -1,0 +1,62 @@
+{
+  "name": "Retail Sales Executive Theme",
+  "dataColors": [
+    "#1E3A8A",
+    "#0D9488",
+    "#F59E0B",
+    "#DC2626",
+    "#6366F1",
+    "#10B981",
+    "#64748B",
+    "#EC4899"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#1E3A8A",
+  "good": "#059669",
+  "neutral": "#D97706",
+  "bad": "#DC2626",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#0F172A" } },
+            "fontSize": 12,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#1E3A8A" } },
+            "fontSize": 24,
+            "fontFamily": "Segoe UI Bold"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#64748B" } },
+            "fontSize": 10
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+product_id,sku,product_name,category,sub_category,unit_price,unit_cost,base_margin_pct
+101,TEC-PH-101,Apex Pro Smartphone 256GB,Technology,Phones,849.00,595.00,29.92
+102,TEC-PH-102,Nova 5G Business Handset,Technology,Phones,620.00,440.00,29.03
+103,TEC-PH-103,ClearVoice VoIP Conference Phone,Technology,Phones,295.00,195.00,33.90
+104,TEC-PH-104,PixelLite Enterprise Mobile,Technology,Phones,499.00,345.00,30.86
+105,TEC-AC-105,AeroDock USB-C Dual 4K Hub,Technology,Accessories,165.00,92.00,44.24
+106,TEC-AC-106,LogiPro Mechanical Keyboard,Technology,Accessories,135.00,76.00,43.70
+107,TEC-AC-107,SilentGlide Ergonomic Mouse,Technology,Accessories,75.00,39.00,48.00
+108,TEC-AC-108,SoundShield ANC Headset,Technology,Accessories,229.00,138.00,39.74
+109,TEC-AC-109,"UltraView 27"" IPS Monitor",Technology,Accessories,389.00,265.00,31.88
+110,TEC-CO-110,Canon ImageClass Laser Copier,Technology,Copiers,1899.00,1215.00,36.02
+111,TEC-CO-111,Xerox WorkCentre High-Speed Copier,Technology,Copiers,2450.00,1590.00,35.10
+112,TEC-CO-112,Brother Compact Color Multifunction,Technology,Copiers,680.00,445.00,34.56
+113,TEC-MA-113,Cubify 3D Industrial Printer,Technology,Machines,1599.00,1475.00,7.75
+114,TEC-MA-114,Lexmark Enterprise Duplex Printer,Technology,Machines,920.00,830.00,9.78
+115,TEC-MA-115,Zebra Thermal Label Press,Technology,Machines,540.00,370.00,31.48
+116,TEC-MA-116,Epson Wide-Format Plotter,Technology,Machines,1340.00,1210.00,9.70
+117,TEC-LP-117,"ThinkBook Pro 14"" Workstation",Technology,Laptops,1299.00,910.00,29.95
+118,TEC-LP-118,"ZenAir Ultrabook 13""",Technology,Laptops,1099.00,760.00,30.85
+119,TEC-AC-119,1TB NVMe Portable SSD,Technology,Accessories,119.00,64.00,46.22
+120,TEC-PH-120,Polycom Executive Speakerphone,Technology,Phones,345.00,220.00,36.23
+201,FUR-CH-201,ErgoMax Mesh Task Chair,Furniture,Chairs,425.00,278.00,34.59
+202,FUR-CH-202,Hon Leather Executive Chair,Furniture,Chairs,580.00,395.00,31.90
+203,FUR-CH-203,Steelcase Lumbar Studio Chair,Furniture,Chairs,690.00,455.00,34.06
+204,FUR-CH-204,Stackable Guest Conference Chair,Furniture,Chairs,160.00,108.00,32.50
+205,FUR-TA-205,Chromcraft Oval Conference Table,Furniture,Tables,780.00,705.00,9.62
+206,FUR-TA-206,Bretford Rectangular Training Table,Furniture,Tables,540.00,492.00,8.89
+207,FUR-TA-207,Bevis Round Oak Bistro Table,Furniture,Tables,465.00,420.00,9.68
+208,FUR-TA-208,"Standing Motorised Desk 60""",Furniture,Tables,645.00,465.00,27.91
+209,FUR-BO-209,Bush Somerset 5-Shelf Bookcase,Furniture,Bookcases,390.00,356.00,8.72
+210,FUR-BO-210,O'Sullivan Cherry Lateral Bookcase,Furniture,Bookcases,485.00,440.00,9.28
+211,FUR-BO-211,Modular Steel Media Shelf,Furniture,Bookcases,275.00,195.00,29.09
+212,FUR-FU-212,LumiDesk LED Architect Lamp,Furniture,Furnishings,88.00,49.00,44.32
+213,FUR-FU-213,Acoustic Felt Desk Partition,Furniture,Furnishings,145.00,86.00,40.69
+214,FUR-FU-214,Anti-Fatigue Standing Mat,Furniture,Furnishings,68.00,37.00,45.59
+215,FUR-FU-215,Tempered Glass Chair Mat,Furniture,Furnishings,125.00,79.00,36.80
+216,FUR-CH-216,Drafting Stool with Footring,Furniture,Chairs,295.00,198.00,32.88
+217,FUR-FU-217,Dual Monitor Articulating Arm,Furniture,Furnishings,139.00,78.00,43.88
+218,FUR-TA-218,Balt Folding Utility Table,Furniture,Tables,310.00,282.00,9.03
+301,OFF-BI-301,Avery Heavy-Duty 3-Ring Binder Pack,Office Supplies,Binders,42.00,21.00,50.00
+302,OFF-BI-302,Fellowes Spiral Binding Machine,Office Supplies,Binders,215.00,196.00,8.84
+303,OFF-BI-303,GBC CombBind Electric Punch,Office Supplies,Binders,265.00,242.00,8.68
+304,OFF-BI-304,Cardinal Presentation View Binders,Office Supplies,Binders,34.00,16.50,51.47
+305,OFF-PA-305,Hammermill Copy Paper (10-Ream Case),Office Supplies,Paper,58.00,33.00,43.10
+306,OFF-PA-306,Southworth Linen Resume Paper,Office Supplies,Paper,32.00,15.00,53.13
+307,OFF-PA-307,Post-it Super Sticky Notes Bulk Pack,Office Supplies,Paper,28.00,13.50,51.79
+308,OFF-PA-308,Xerox Bright White Cardstock,Office Supplies,Paper,44.00,23.00,47.73
+309,OFF-ST-309,Hon 4-Drawer Vertical File Cabinet,Office Supplies,Storage,410.00,278.00,32.20
+310,OFF-ST-310,Bankers Box Heavy-Duty Storage (12pk),Office Supplies,Storage,64.00,35.00,45.31
+311,OFF-ST-311,Safco Rolling Steel Utility Cart,Office Supplies,Storage,185.00,122.00,34.05
+312,OFF-AP-312,Fellowes Cross-Cut Paper Shredder,Office Supplies,Appliances,249.00,162.00,34.94
+313,OFF-AP-313,Keurig Commercial Office Brewer,Office Supplies,Appliances,199.00,125.00,37.19
+314,OFF-AP-314,Honeywell HEPA Desk Air Purifier,Office Supplies,Appliances,155.00,96.00,38.06
+315,OFF-AR-315,Prismacolor Premier Marker Set,Office Supplies,Art,62.00,31.00,50.00
+316,OFF-AR-316,Quartet Magnetic Glass Whiteboard,Office Supplies,Art,175.00,108.00,38.29
+317,OFF-EN-317,Columbian Security Catalog Envelopes,Office Supplies,Envelopes,38.00,18.00,52.63
+318,OFF-LA-318,"Avery Shipping Labels (2,500ct)",Office Supplies,Labels,46.00,22.00,52.17
+319,OFF-SU-319,Martin Yale Heavy-Duty Guillotine Trimmer,Office Supplies,Supplies,210.00,195.00,7.14
+320,OFF-SU-320,Bostitch Electric Heavy Stapler,Office Supplies,Supplies,89.00,52.00,41.57
+321,OFF-SU-321,Highland Industrial Tape Dispenser Case,Office Supplies,Supplies,54.00,29.00,46.30
+322,OFF-FA-322,Acco Brass Paper Fasteners Bulk,Office Supplies,Fasteners,22.00,11.00,50.00

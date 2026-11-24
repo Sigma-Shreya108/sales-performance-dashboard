@@ -1,0 +1,4 @@
+segment,total_orders,line_items,units_sold,net_sales,sales_share_pct,total_profit,profit_margin_pct,avg_discount_pct
+Consumer,2552,4902,11776,4212425.70,49.29,363794.08,8.64,12.95
+Corporate,1664,3202,7688,2715539.95,31.78,225000.96,8.29,12.92
+Home Office,980,1896,4499,1617735.60,18.93,125098.36,7.73,12.88

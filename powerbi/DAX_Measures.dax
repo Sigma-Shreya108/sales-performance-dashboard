@@ -1,0 +1,154 @@
+// ============================================================================
+// DAX Measures Library - Retail Sales Performance Dashboard
+// Model Tables: FactOrderItems, DimOrders, DimProducts, DimCustomers, DimRegions, DimDate
+// ============================================================================
+
+// --- [01 KPIs] Core Financial & Volume Metrics ---
+Total Orders =
+DISTINCTCOUNT( FactOrderItems[order_id] )
+
+Total Order Lines =
+COUNTROWS( FactOrderItems )
+
+Total Units Sold =
+SUM( FactOrderItems[quantity] )
+
+Total Gross Sales =
+SUM( FactOrderItems[gross_sales] )
+
+Total Discount Given =
+SUMX( FactOrderItems, FactOrderItems[gross_sales] - FactOrderItems[net_sales] )
+
+Total Net Sales =
+SUM( FactOrderItems[net_sales] )
+
+Total COGS =
+SUM( FactOrderItems[cost_amount] )
+
+Total Shipping Cost =
+SUM( FactOrderItems[shipping_cost] )
+
+Total Profit =
+SUM( FactOrderItems[profit] )
+
+Profit Margin % =
+DIVIDE( [Total Profit], [Total Net Sales], 0 )
+
+Average Discount % =
+AVERAGE( FactOrderItems[discount_rate] )
+
+Average Order Value =
+DIVIDE( [Total Net Sales], [Total Orders], 0 )
+
+Loss Making Lines =
+CALCULATE(
+    COUNTROWS( FactOrderItems ),
+    FactOrderItems[profit] < 0
+)
+
+Loss Line Rate % =
+DIVIDE( [Loss Making Lines], [Total Order Lines], 0 )
+
+
+// --- [02 Time Intelligence] Trends, MoM, YoY, YTD ---
+Sales YTD =
+TOTALYTD( [Total Net Sales], DimDate[Date] )
+
+Profit YTD =
+TOTALYTD( [Total Profit], DimDate[Date] )
+
+Sales Prior Month =
+CALCULATE( [Total Net Sales], DATEADD( DimDate[Date], -1, MONTH ) )
+
+Sales MoM Growth % =
+DIVIDE( [Total Net Sales] - [Sales Prior Month], [Sales Prior Month], BLANK() )
+
+Sales Prior Year =
+CALCULATE( [Total Net Sales], SAMEPERIODLASTYEAR( DimDate[Date] ) )
+
+Sales YoY Growth % =
+DIVIDE( [Total Net Sales] - [Sales Prior Year], [Sales Prior Year], BLANK() )
+
+Rolling 3M Avg Sales =
+AVERAGEX(
+    DATESINPERIOD( DimDate[Date], LASTDATE( DimDate[Date] ), -3, MONTH ),
+    [Total Net Sales]
+)
+
+
+// --- [03 Discount & Margin Erosion] ---
+Full Price Margin % =
+CALCULATE(
+    [Profit Margin %],
+    FactOrderItems[discount_rate] = 0
+)
+
+Margin Erosion vs Full Price (pts) =
+( [Profit Margin %] - [Full Price Margin %] ) * 100
+
+High Discount Orders Share % =
+DIVIDE(
+    CALCULATE( COUNTROWS( FactOrderItems ), FactOrderItems[discount_rate] > 0.15 ),
+    [Total Order Lines],
+    0
+)
+
+Target Margin % =
+AVERAGE( DimRegions[target_margin_pct] ) / 100
+
+Margin Variance vs Target (pts) =
+( [Profit Margin %] - [Target Margin %] ) * 100
+
+
+// --- [04 Product Ranking & Loss-Making Diagnostics] ---
+Product Profit Rank Desc =
+RANKX( ALL( DimProducts[product_name] ), [Total Profit], , DESC, DENSE )
+
+Product Profit Rank Asc =
+RANKX( ALL( DimProducts[product_name] ), [Total Profit], , ASC, DENSE )
+
+Is Loss Making Product =
+IF( [Total Profit] < 0, 1, 0 )
+
+Profit Low Discount (<=15%) =
+CALCULATE( [Total Profit], FactOrderItems[discount_rate] <= 0.15 )
+
+Profit High Discount (>15%) =
+CALCULATE( [Total Profit], FactOrderItems[discount_rate] > 0.15 )
+
+Shipping % of Net Sales =
+DIVIDE( [Total Shipping Cost], [Total Net Sales], 0 )
+
+SKU Risk Status =
+SWITCH(
+    TRUE(),
+    [Total Profit] < -2000, "CRITICAL LOSS",
+    [Total Profit] < 0, "LOSS-MAKING",
+    [Profit Margin %] < 0.05, "AT-RISK (<5%)",
+    "HEALTHY"
+)
+
+Recommended Action =
+VAR SubCat = SELECTEDVALUE( DimProducts[sub_category] )
+VAR Cat = SELECTEDVALUE( DimProducts[category] )
+RETURN
+SWITCH(
+    TRUE(),
+    [Total Profit] >= 0 && [Profit Margin %] >= 0.05, "Maintain current pricing & promo cadence",
+    SubCat IN {"Tables", "Bookcases"} && [Shipping % of Net Sales] >= 0.11,
+        "Add $35 flat LTL freight fee, cap discount at 10%, and raise list price 10%",
+    Cat = "Technology" && [High Discount Orders Share %] >= 0.70,
+        "Enforce 12% max promo cap, require service-contract bundle, and renegotiate vendor cost",
+    SubCat IN {"Binders", "Supplies"},
+        "Discontinue standalone discounting (>15%) or replace SKU with higher-margin model",
+    "Renegotiate supplier COGS by 10% and cap promotional discounts at 10%"
+)
+
+KPI Narrative Banner =
+VAR MarginText = FORMAT( [Profit Margin %], "0.0%" )
+VAR LossCount = CALCULATE( COUNTROWS( VALUES( DimProducts[product_id] ) ), FILTER( VALUES( DimProducts[product_id] ), [Total Profit] < 0 ) )
+RETURN
+    "Net Sales: " & FORMAT( [Total Net Sales], "$#,##0" ) &
+    " | Profit: " & FORMAT( [Total Profit], "$#,##0" ) &
+    " (" & MarginText & " Margin)" &
+    " | Flagged Loss-Making SKUs: " & LossCount

@@ -1,0 +1,801 @@
+customer_id,customer_name,segment,region_id,state,city
+CUST-0001,Ava Ramirez,Consumer,1,California,San Diego
+CUST-0002,Elijah Rodriguez,Home Office,2,Virginia,Richmond
+CUST-0003,Ava Williams,Consumer,3,Illinois,Chicago
+CUST-0004,Henry Martinez,Consumer,3,Texas,Dallas
+CUST-0005,Ethan Thomas,Corporate,1,Colorado,Denver
+CUST-0006,James Anderson,Consumer,1,California,San Diego
+CUST-0007,Lucas Walker,Corporate,1,California,San Diego
+CUST-0008,Aria Perez,Home Office,4,Florida,Tampa
+CUST-0009,Mia Garcia,Corporate,3,Texas,Houston
+CUST-0010,Jack Johnson,Corporate,4,Florida,Tampa
+CUST-0011,Liam Lopez,Home Office,4,Tennessee,Nashville
+CUST-0012,Mason Clark,Corporate,2,Virginia,Richmond
+CUST-0013,Aria Thompson,Corporate,1,Oregon,Portland
+CUST-0014,Emma Clark,Consumer,4,Georgia,Atlanta
+CUST-0015,Mason Walker,Corporate,4,Louisiana,New Orleans
+CUST-0016,Chloe Robinson,Consumer,3,Texas,Houston
+CUST-0017,Benjamin Thomas,Home Office,1,California,San Diego
+CUST-0018,James Perez,Home Office,3,Michigan,Detroit
+CUST-0019,Logan Young,Consumer,4,Tennessee,Nashville
+CUST-0020,Benjamin Williams,Corporate,3,Michigan,Detroit
+CUST-0021,Daniel Sanchez,Consumer,2,New Jersey,Newark
+CUST-0022,Nora Patel,Consumer,3,Indiana,Indianapolis
+CUST-0023,Olivia Martin,Corporate,3,Texas,Dallas
+CUST-0024,Abigail Clark,Consumer,3,Michigan,Detroit
+CUST-0025,Logan Garcia,Consumer,3,Michigan,Detroit
+CUST-0026,Emma Rodriguez,Home Office,1,Arizona,Phoenix
+CUST-0027,Amelia Walker,Consumer,2,New York,New York City
+CUST-0028,Nora Sanchez,Home Office,4,Louisiana,New Orleans
+CUST-0029,Aria Clark,Consumer,4,Florida,Tampa
+CUST-0030,Isabella Walker,Corporate,1,California,Los Angeles
+CUST-0031,Evelyn Moore,Consumer,4,Florida,Tampa
+CUST-0032,Benjamin Thompson,Consumer,1,Washington,Seattle
+CUST-0033,Chloe Miller,Home Office,4,North Carolina,Charlotte
+CUST-0034,Evelyn Lee,Corporate,4,Florida,Miami
+CUST-0035,Isabella Hernandez,Consumer,1,Washington,Seattle
+CUST-0036,Benjamin Perez,Corporate,4,Louisiana,New Orleans
+CUST-0037,Noah Martin,Consumer,3,Texas,Dallas
+CUST-0038,Chloe Moore,Consumer,1,California,San Diego
+CUST-0039,Isabella Thompson,Consumer,2,New Jersey,Newark
+CUST-0040,Aria Lewis,Home Office,1,Arizona,Phoenix
+CUST-0041,Rohan Walker,Corporate,1,California,Los Angeles
+CUST-0042,Chloe Thomas,Consumer,3,Michigan,Detroit
+CUST-0043,Aria Sanchez,Consumer,1,California,Los Angeles
+CUST-0044,Amelia Lopez,Corporate,2,New York,New York City
+CUST-0045,Logan Walker,Corporate,2,Pennsylvania,Philadelphia
+CUST-0046,Emma Clark,Consumer,3,Michigan,Detroit
+CUST-0047,Elijah Walker,Consumer,1,California,Los Angeles
+CUST-0048,Logan Clark,Consumer,3,Minnesota,Minneapolis
+CUST-0049,Sebastian Williams,Corporate,3,Illinois,Chicago
+CUST-0050,Elijah Young,Corporate,1,Washington,Seattle
+CUST-0051,Nora White,Consumer,3,Michigan,Detroit
+CUST-0052,Aria Taylor,Consumer,3,Texas,Dallas
+CUST-0053,Daniel Anderson,Consumer,1,California,San Diego
+CUST-0054,Isabella Thomas,Corporate,3,Michigan,Detroit
+CUST-0055,Ava Rodriguez,Consumer,2,Massachusetts,Boston
+CUST-0056,Emma Chen,Consumer,4,Louisiana,New Orleans
+CUST-0057,Logan Patel,Corporate,3,Minnesota,Minneapolis
+CUST-0058,Olivia Thompson,Corporate,2,New Jersey,Newark
+CUST-0059,Henry Lee,Corporate,2,Ohio,Columbus
+CUST-0060,Sebastian Sanchez,Consumer,4,Tennessee,Nashville
+CUST-0061,Ananya Thomas,Consumer,3,Minnesota,Minneapolis
+CUST-0062,Ananya Johnson,Home Office,1,California,Los Angeles
+CUST-0063,Evelyn Moore,Consumer,3,Texas,Houston
+CUST-0064,Mia Young,Consumer,2,Ohio,Columbus
+CUST-0065,Henry Miller,Consumer,2,Massachusetts,Boston
+CUST-0066,Emma Miller,Corporate,4,Florida,Tampa
+CUST-0067,Benjamin White,Corporate,1,Arizona,Phoenix
+CUST-0068,Ethan Harris,Corporate,4,Florida,Miami
+CUST-0069,Olivia Robinson,Consumer,4,North Carolina,Charlotte
+CUST-0070,Daniel Harris,Consumer,2,New Jersey,Newark
+CUST-0071,Ethan Harris,Corporate,3,Illinois,Chicago
+CUST-0072,Isabella Hernandez,Home Office,4,Florida,Tampa
+CUST-0073,Nora Sanchez,Corporate,4,Georgia,Atlanta
+CUST-0074,Daniel Wilson,Corporate,3,Michigan,Detroit
+CUST-0075,Amelia Miller,Consumer,1,Washington,Seattle
+CUST-0076,Ava Davis,Corporate,1,Oregon,Portland
+CUST-0077,Sophia Sanchez,Corporate,1,California,Los Angeles
+CUST-0078,Isabella Williams,Consumer,4,Florida,Tampa
+CUST-0079,Elijah Robinson,Home Office,1,California,San Francisco
+CUST-0080,Evelyn Johnson,Consumer,2,New York,New York City
+CUST-0081,Aria Martinez,Corporate,1,California,San Francisco
+CUST-0082,Mason Lopez,Consumer,1,California,San Diego
+CUST-0083,Aiden Moore,Consumer,1,Arizona,Phoenix
+CUST-0084,Nora Thompson,Consumer,2,Virginia,Richmond
+CUST-0085,Amelia Chen,Consumer,1,Arizona,Phoenix
+CUST-0086,Ananya Thomas,Corporate,2,New York,New York City
+CUST-0087,Amelia Robinson,Corporate,1,Colorado,Denver
+CUST-0088,Lucas Thomas,Corporate,3,Illinois,Chicago
+CUST-0089,Olivia Garcia,Corporate,4,Louisiana,New Orleans
+CUST-0090,Amelia Chen,Consumer,1,Arizona,Phoenix
+CUST-0091,Isabella Young,Consumer,2,Pennsylvania,Philadelphia
+CUST-0092,Sebastian Walker,Consumer,4,Louisiana,New Orleans
+CUST-0093,Sophia Thompson,Consumer,3,Minnesota,Minneapolis
+CUST-0094,Rohan Miller,Consumer,4,Florida,Miami
+CUST-0095,Jack Wilson,Corporate,2,Virginia,Richmond
+CUST-0096,Zoe Jackson,Home Office,1,California,San Diego
+CUST-0097,James Martin,Corporate,4,Tennessee,Nashville
+CUST-0098,Abigail Wilson,Home Office,2,New York,New York City
+CUST-0099,Logan Taylor,Consumer,2,Virginia,Richmond
+CUST-0100,Aria Clark,Consumer,4,Florida,Tampa
+CUST-0101,Elijah Garcia,Consumer,1,Colorado,Denver
+CUST-0102,Liam Taylor,Corporate,4,North Carolina,Charlotte
+CUST-0103,Evelyn Lopez,Consumer,2,Massachusetts,Boston
+CUST-0104,Elijah White,Corporate,2,New York,New York City
+CUST-0105,Olivia Garcia,Consumer,4,North Carolina,Charlotte
+CUST-0106,Evelyn Clark,Corporate,2,New Jersey,Newark
+CUST-0107,Zoe Thompson,Home Office,3,Michigan,Detroit
+CUST-0108,Olivia Lopez,Corporate,3,Texas,Houston
+CUST-0109,Emma Rodriguez,Consumer,1,California,San Diego
+CUST-0110,Mason Williams,Corporate,4,Florida,Miami
+CUST-0111,Jack Wilson,Consumer,2,Massachusetts,Boston
+CUST-0112,Ava Jackson,Consumer,3,Texas,Dallas
+CUST-0113,Nora Williams,Home Office,2,New Jersey,Newark
+CUST-0114,Harper Martin,Home Office,3,Michigan,Detroit
+CUST-0115,Daniel Taylor,Corporate,2,Pennsylvania,Philadelphia
+CUST-0116,Ava Hernandez,Corporate,1,California,San Diego
+CUST-0117,Isabella Sanchez,Consumer,1,Oregon,Portland
+CUST-0118,Chloe Sanchez,Corporate,2,New York,New York City
+CUST-0119,Ava Perez,Consumer,4,Florida,Miami
+CUST-0120,Noah Hernandez,Consumer,2,Massachusetts,Boston
+CUST-0121,Sebastian White,Home Office,4,North Carolina,Charlotte
+CUST-0122,Benjamin Lee,Consumer,4,Florida,Tampa
+CUST-0123,Elijah Martinez,Home Office,1,California,San Diego
+CUST-0124,Amelia Davis,Consumer,1,California,San Francisco
+CUST-0125,Amelia Garcia,Corporate,1,California,San Diego
+CUST-0126,Benjamin Robinson,Home Office,2,New Jersey,Newark
+CUST-0127,Chloe Garcia,Home Office,1,Arizona,Phoenix
+CUST-0128,Lucas Harris,Consumer,1,Washington,Seattle
+CUST-0129,Nora Wilson,Corporate,4,Louisiana,New Orleans
+CUST-0130,Harper Davis,Consumer,4,Georgia,Atlanta
+CUST-0131,Rohan Sanchez,Consumer,2,New Jersey,Newark
+CUST-0132,Daniel Thomas,Consumer,2,Pennsylvania,Philadelphia
+CUST-0133,Logan Martinez,Consumer,2,Massachusetts,Boston
+CUST-0134,Daniel Garcia,Consumer,3,Texas,Dallas
+CUST-0135,Aria Lewis,Corporate,3,Texas,Houston
+CUST-0136,Henry Johnson,Corporate,3,Texas,Houston
+CUST-0137,Lucas Lee,Home Office,3,Texas,Dallas
+CUST-0138,Amelia Robinson,Consumer,4,Florida,Tampa
+CUST-0139,Benjamin Garcia,Corporate,1,California,San Diego
+CUST-0140,Ethan Chen,Home Office,3,Minnesota,Minneapolis
+CUST-0141,Amelia Lewis,Consumer,1,California,San Francisco
+CUST-0142,Aria Martin,Corporate,4,Georgia,Atlanta
+CUST-0143,Daniel Taylor,Consumer,1,Oregon,Portland
+CUST-0144,James Sanchez,Consumer,4,Louisiana,New Orleans
+CUST-0145,Elijah Lee,Corporate,3,Michigan,Detroit
+CUST-0146,Nora Lee,Consumer,2,Virginia,Richmond
+CUST-0147,Ananya Clark,Home Office,2,New Jersey,Newark
+CUST-0148,Daniel Martin,Corporate,4,Florida,Miami
+CUST-0149,Lucas Robinson,Consumer,4,Florida,Tampa
+CUST-0150,Isabella Anderson,Consumer,4,Florida,Miami
+CUST-0151,Mason Perez,Consumer,4,Florida,Tampa
+CUST-0152,Emma Jackson,Home Office,3,Indiana,Indianapolis
+CUST-0153,Liam Perez,Corporate,4,Louisiana,New Orleans
+CUST-0154,Mason Robinson,Corporate,2,Pennsylvania,Philadelphia
+CUST-0155,Jack Rodriguez,Home Office,1,California,Los Angeles
+CUST-0156,Zoe Thompson,Consumer,2,Virginia,Richmond
+CUST-0157,Lucas Miller,Consumer,4,Florida,Tampa
+CUST-0158,Nora Martin,Corporate,1,California,San Francisco
+CUST-0159,Daniel Lopez,Consumer,4,Georgia,Atlanta
+CUST-0160,Daniel Hernandez,Consumer,3,Texas,Dallas
+CUST-0161,Sebastian Anderson,Corporate,1,Colorado,Denver
+CUST-0162,Chloe Williams,Consumer,2,Ohio,Columbus
+CUST-0163,Olivia Walker,Consumer,3,Minnesota,Minneapolis
+CUST-0164,Nora Taylor,Consumer,1,California,San Diego
+CUST-0165,Liam Moore,Consumer,3,Illinois,Chicago
+CUST-0166,Amelia Anderson,Home Office,1,Arizona,Phoenix
+CUST-0167,Benjamin Davis,Corporate,4,Florida,Miami
+CUST-0168,Liam Johnson,Home Office,2,Ohio,Columbus
+CUST-0169,Henry Johnson,Consumer,3,Illinois,Chicago
+CUST-0170,Benjamin Ramirez,Consumer,1,California,San Francisco
+CUST-0171,Ananya Clark,Home Office,4,Louisiana,New Orleans
+CUST-0172,Ava Williams,Home Office,1,Arizona,Phoenix
+CUST-0173,Ava Walker,Consumer,4,Florida,Miami
+CUST-0174,James Johnson,Corporate,4,Tennessee,Nashville
+CUST-0175,Lucas Martin,Home Office,1,Oregon,Portland
+CUST-0176,Noah Lopez,Home Office,4,Florida,Tampa
+CUST-0177,James Ramirez,Consumer,1,California,Los Angeles
+CUST-0178,Sebastian Ramirez,Consumer,2,Pennsylvania,Philadelphia
+CUST-0179,Harper Davis,Corporate,1,Arizona,Phoenix
+CUST-0180,Mason Patel,Consumer,3,Michigan,Detroit
+CUST-0181,James Martin,Corporate,1,California,San Diego
+CUST-0182,Jack Miller,Corporate,3,Illinois,Chicago
+CUST-0183,Olivia Miller,Consumer,4,Florida,Tampa
+CUST-0184,Chloe Thompson,Consumer,2,New Jersey,Newark
+CUST-0185,Abigail Robinson,Corporate,3,Texas,Houston
+CUST-0186,Harper Anderson,Consumer,1,Washington,Seattle
+CUST-0187,Daniel Perez,Consumer,2,New Jersey,Newark
+CUST-0188,Mason Sanchez,Home Office,1,California,San Diego
+CUST-0189,Olivia Williams,Corporate,2,Ohio,Columbus
+CUST-0190,Nora Jackson,Home Office,4,Florida,Miami
+CUST-0191,Benjamin Perez,Corporate,3,Indiana,Indianapolis
+CUST-0192,Amelia Thompson,Corporate,4,North Carolina,Charlotte
+CUST-0193,Amelia Williams,Corporate,1,Washington,Seattle
+CUST-0194,Abigail Lopez,Consumer,2,New Jersey,Newark
+CUST-0195,Lucas Williams,Consumer,4,Louisiana,New Orleans
+CUST-0196,Aiden Lewis,Corporate,4,Georgia,Atlanta
+CUST-0197,Isabella Sanchez,Corporate,3,Illinois,Chicago
+CUST-0198,Sebastian Davis,Consumer,4,Florida,Tampa
+CUST-0199,James Walker,Corporate,4,Florida,Tampa
+CUST-0200,Ava Thompson,Corporate,2,Massachusetts,Boston
+CUST-0201,Sophia Garcia,Home Office,2,Ohio,Columbus
+CUST-0202,Zoe Martinez,Consumer,3,Texas,Dallas
+CUST-0203,Aria Johnson,Consumer,4,Florida,Tampa
+CUST-0204,Daniel Perez,Corporate,4,Florida,Miami
+CUST-0205,Evelyn Lopez,Consumer,3,Illinois,Chicago
+CUST-0206,Mason Martin,Corporate,3,Minnesota,Minneapolis
+CUST-0207,James Miller,Consumer,3,Indiana,Indianapolis
+CUST-0208,Lucas Hernandez,Consumer,3,Illinois,Chicago
+CUST-0209,Mia Hernandez,Consumer,1,Oregon,Portland
+CUST-0210,Evelyn Chen,Corporate,3,Indiana,Indianapolis
+CUST-0211,Nora Chen,Consumer,3,Illinois,Chicago
+CUST-0212,Benjamin Thomas,Consumer,3,Indiana,Indianapolis
+CUST-0213,Noah Walker,Home Office,2,Virginia,Richmond
+CUST-0214,Chloe Rodriguez,Corporate,4,Georgia,Atlanta
+CUST-0215,Liam Johnson,Home Office,3,Michigan,Detroit
+CUST-0216,Evelyn Robinson,Corporate,3,Minnesota,Minneapolis
+CUST-0217,James Garcia,Home Office,3,Texas,Dallas
+CUST-0218,Logan Lewis,Consumer,2,Pennsylvania,Philadelphia
+CUST-0219,Harper Martin,Consumer,1,California,Los Angeles
+CUST-0220,Olivia Davis,Consumer,2,Virginia,Richmond
+CUST-0221,Noah Thompson,Consumer,4,Florida,Tampa
+CUST-0222,Nora Wilson,Corporate,4,Tennessee,Nashville
+CUST-0223,Benjamin Clark,Corporate,3,Texas,Houston
+CUST-0224,Ava White,Home Office,3,Minnesota,Minneapolis
+CUST-0225,Mason Walker,Consumer,2,New Jersey,Newark
+CUST-0226,Liam Wilson,Consumer,4,Tennessee,Nashville
+CUST-0227,Logan Jackson,Consumer,4,Louisiana,New Orleans
+CUST-0228,Emma Ramirez,Consumer,4,Tennessee,Nashville
+CUST-0229,Chloe Clark,Corporate,1,California,San Francisco
+CUST-0230,Sophia White,Consumer,3,Indiana,Indianapolis
+CUST-0231,Noah Lewis,Consumer,3,Illinois,Chicago
+CUST-0232,Amelia Patel,Home Office,4,Florida,Tampa
+CUST-0233,Chloe Sanchez,Home Office,1,Colorado,Denver
+CUST-0234,Ananya Anderson,Corporate,3,Minnesota,Minneapolis
+CUST-0235,Nora Hernandez,Home Office,2,New Jersey,Newark
+CUST-0236,Noah Moore,Home Office,3,Texas,Dallas
+CUST-0237,Ava Hernandez,Consumer,4,Tennessee,Nashville
+CUST-0238,James Garcia,Home Office,4,Florida,Miami
+CUST-0239,Lucas Martinez,Consumer,1,California,San Francisco
+CUST-0240,Sebastian Williams,Corporate,2,Massachusetts,Boston
+CUST-0241,Aria Sanchez,Consumer,3,Texas,Houston
+CUST-0242,Harper Martinez,Consumer,4,Tennessee,Nashville
+CUST-0243,Noah Young,Corporate,1,Oregon,Portland
+CUST-0244,Liam Hernandez,Home Office,4,Tennessee,Nashville
+CUST-0245,Noah Martin,Consumer,1,Arizona,Phoenix
+CUST-0246,Aria Thomas,Consumer,1,California,San Francisco
+CUST-0247,Aria Walker,Corporate,3,Michigan,Detroit
+CUST-0248,Sophia Moore,Home Office,4,Florida,Miami
+CUST-0249,Zoe White,Consumer,1,California,San Diego
+CUST-0250,Ethan Hernandez,Home Office,2,Virginia,Richmond
+CUST-0251,Evelyn Wilson,Consumer,3,Minnesota,Minneapolis
+CUST-0252,Ava Johnson,Home Office,1,California,San Francisco
+CUST-0253,Ava Martin,Corporate,2,Ohio,Columbus
+CUST-0254,Sophia Hernandez,Corporate,2,Virginia,Richmond
+CUST-0255,Evelyn White,Consumer,2,New Jersey,Newark
+CUST-0256,Zoe Anderson,Corporate,1,Oregon,Portland
+CUST-0257,Chloe Martinez,Corporate,4,North Carolina,Charlotte
+CUST-0258,Henry Young,Corporate,2,New Jersey,Newark
+CUST-0259,Amelia Thompson,Corporate,3,Texas,Dallas
+CUST-0260,Ananya Clark,Consumer,2,Pennsylvania,Philadelphia
+CUST-0261,James Lee,Consumer,3,Texas,Houston
+CUST-0262,Zoe Sanchez,Consumer,2,Virginia,Richmond
+CUST-0263,Ananya Rodriguez,Consumer,2,Ohio,Columbus
+CUST-0264,Evelyn Rodriguez,Consumer,4,Florida,Tampa
+CUST-0265,Abigail Young,Consumer,2,Ohio,Columbus
+CUST-0266,Lucas Martin,Consumer,4,Florida,Miami
+CUST-0267,Harper Thomas,Corporate,1,Colorado,Denver
+CUST-0268,Harper Lopez,Consumer,4,Louisiana,New Orleans
+CUST-0269,Daniel Hernandez,Corporate,1,California,San Francisco
+CUST-0270,Amelia Young,Corporate,4,Louisiana,New Orleans
+CUST-0271,Abigail Thomas,Consumer,2,Massachusetts,Boston
+CUST-0272,Aria Lee,Home Office,1,California,San Francisco
+CUST-0273,Sophia Lee,Consumer,3,Texas,Houston
+CUST-0274,Harper Thompson,Consumer,1,California,Los Angeles
+CUST-0275,Lucas Chen,Consumer,3,Texas,Houston
+CUST-0276,Sebastian Anderson,Consumer,1,Washington,Seattle
+CUST-0277,Daniel Williams,Consumer,4,Florida,Tampa
+CUST-0278,Chloe Garcia,Corporate,2,Pennsylvania,Philadelphia
+CUST-0279,Liam Martin,Corporate,1,California,San Diego
+CUST-0280,Jack Thomas,Consumer,3,Michigan,Detroit
+CUST-0281,Olivia Harris,Consumer,1,Washington,Seattle
+CUST-0282,Nora Moore,Consumer,4,Louisiana,New Orleans
+CUST-0283,James Thomas,Home Office,3,Indiana,Indianapolis
+CUST-0284,Aria Young,Consumer,2,New York,New York City
+CUST-0285,Jack Williams,Corporate,2,Virginia,Richmond
+CUST-0286,Isabella Rodriguez,Consumer,2,Ohio,Columbus
+CUST-0287,Olivia Thompson,Corporate,4,Florida,Tampa
+CUST-0288,Sophia Lopez,Consumer,4,Georgia,Atlanta
+CUST-0289,Emma Thompson,Consumer,2,Virginia,Richmond
+CUST-0290,Olivia Martin,Consumer,4,Florida,Tampa
+CUST-0291,Sebastian Lee,Consumer,2,New York,New York City
+CUST-0292,Elijah Taylor,Corporate,4,Georgia,Atlanta
+CUST-0293,Amelia Lee,Corporate,3,Texas,Dallas
+CUST-0294,Noah Martinez,Home Office,3,Michigan,Detroit
+CUST-0295,Noah Hernandez,Consumer,2,Ohio,Columbus
+CUST-0296,Liam Robinson,Consumer,3,Illinois,Chicago
+CUST-0297,Sebastian Lopez,Consumer,2,New Jersey,Newark
+CUST-0298,James Lee,Consumer,3,Texas,Houston
+CUST-0299,Aria Perez,Corporate,2,Ohio,Columbus
+CUST-0300,Liam Williams,Corporate,2,Pennsylvania,Philadelphia
+CUST-0301,Chloe Davis,Home Office,1,Colorado,Denver
+CUST-0302,Liam Young,Corporate,4,Louisiana,New Orleans
+CUST-0303,Henry Perez,Home Office,4,Florida,Tampa
+CUST-0304,Abigail Jackson,Corporate,3,Illinois,Chicago
+CUST-0305,Aria Anderson,Home Office,4,Georgia,Atlanta
+CUST-0306,James Clark,Consumer,4,Georgia,Atlanta
+CUST-0307,Amelia Martin,Corporate,3,Michigan,Detroit
+CUST-0308,Benjamin Hernandez,Consumer,3,Texas,Dallas
+CUST-0309,Ava Lewis,Consumer,2,Pennsylvania,Philadelphia
+CUST-0310,Aria Johnson,Consumer,1,California,San Francisco
+CUST-0311,Harper Miller,Home Office,3,Minnesota,Minneapolis
+CUST-0312,Logan Chen,Consumer,4,Tennessee,Nashville
+CUST-0313,Evelyn Perez,Consumer,4,Tennessee,Nashville
+CUST-0314,Isabella Clark,Corporate,3,Texas,Houston
+CUST-0315,Henry Davis,Consumer,1,California,San Francisco
+CUST-0316,Amelia Anderson,Corporate,1,California,San Diego
+CUST-0317,Elijah Young,Home Office,2,Ohio,Columbus
+CUST-0318,Amelia Patel,Consumer,3,Indiana,Indianapolis
+CUST-0319,Ava Patel,Consumer,3,Illinois,Chicago
+CUST-0320,Chloe Thompson,Consumer,1,Washington,Seattle
+CUST-0321,Henry Harris,Consumer,3,Michigan,Detroit
+CUST-0322,Emma Ramirez,Consumer,4,North Carolina,Charlotte
+CUST-0323,Ethan Jackson,Home Office,1,Colorado,Denver
+CUST-0324,Harper Taylor,Corporate,1,California,San Francisco
+CUST-0325,Elijah Walker,Consumer,1,Colorado,Denver
+CUST-0326,Logan Hernandez,Consumer,2,Ohio,Columbus
+CUST-0327,Aiden Hernandez,Corporate,4,Tennessee,Nashville
+CUST-0328,Evelyn Clark,Consumer,3,Michigan,Detroit
+CUST-0329,Amelia Patel,Corporate,2,Massachusetts,Boston
+CUST-0330,Mia Thomas,Consumer,3,Texas,Houston
+CUST-0331,Olivia White,Home Office,4,Georgia,Atlanta
+CUST-0332,Ethan Sanchez,Consumer,3,Michigan,Detroit
+CUST-0333,Nora Johnson,Consumer,2,Massachusetts,Boston
+CUST-0334,Amelia Taylor,Corporate,3,Illinois,Chicago
+CUST-0335,Chloe Taylor,Corporate,2,Pennsylvania,Philadelphia
+CUST-0336,Sebastian Taylor,Consumer,4,Tennessee,Nashville
+CUST-0337,Ethan White,Corporate,1,California,San Diego
+CUST-0338,Daniel Hernandez,Consumer,1,Colorado,Denver
+CUST-0339,Ananya Clark,Corporate,4,North Carolina,Charlotte
+CUST-0340,Lucas Moore,Corporate,4,Georgia,Atlanta
+CUST-0341,Rohan Walker,Consumer,2,Pennsylvania,Philadelphia
+CUST-0342,Logan White,Corporate,3,Minnesota,Minneapolis
+CUST-0343,Chloe Lee,Home Office,4,Louisiana,New Orleans
+CUST-0344,James White,Consumer,1,Washington,Seattle
+CUST-0345,Logan Clark,Consumer,4,North Carolina,Charlotte
+CUST-0346,Isabella Harris,Home Office,3,Indiana,Indianapolis
+CUST-0347,Logan Robinson,Consumer,1,California,San Diego
+CUST-0348,Benjamin Williams,Corporate,1,Colorado,Denver
+CUST-0349,Ananya Williams,Corporate,4,Louisiana,New Orleans
+CUST-0350,Rohan Ramirez,Consumer,3,Texas,Dallas
+CUST-0351,James Thompson,Consumer,1,Arizona,Phoenix
+CUST-0352,Logan Ramirez,Consumer,4,Florida,Miami
+CUST-0353,Sebastian Thompson,Corporate,4,Georgia,Atlanta
+CUST-0354,Daniel Johnson,Home Office,4,Florida,Tampa
+CUST-0355,Aria Lopez,Corporate,4,Georgia,Atlanta
+CUST-0356,Olivia White,Consumer,1,California,Los Angeles
+CUST-0357,James Anderson,Corporate,3,Michigan,Detroit
+CUST-0358,Henry Chen,Corporate,1,Oregon,Portland
+CUST-0359,Sebastian Jackson,Home Office,2,Ohio,Columbus
+CUST-0360,Benjamin Moore,Consumer,2,New Jersey,Newark
+CUST-0361,Rohan Walker,Home Office,4,North Carolina,Charlotte
+CUST-0362,Chloe Williams,Corporate,2,New York,New York City
+CUST-0363,Elijah Ramirez,Consumer,1,Arizona,Phoenix
+CUST-0364,Lucas Chen,Corporate,4,Florida,Tampa
+CUST-0365,Sophia Garcia,Corporate,1,California,San Diego
+CUST-0366,Aiden Robinson,Consumer,1,Arizona,Phoenix
+CUST-0367,Elijah Chen,Consumer,2,Ohio,Columbus
+CUST-0368,Mason Garcia,Corporate,1,California,San Francisco
+CUST-0369,Emma Martinez,Home Office,2,Ohio,Columbus
+CUST-0370,Sebastian Wilson,Corporate,1,Colorado,Denver
+CUST-0371,Isabella Hernandez,Consumer,4,Georgia,Atlanta
+CUST-0372,Aria Martinez,Home Office,1,Arizona,Phoenix
+CUST-0373,Abigail Anderson,Corporate,2,New Jersey,Newark
+CUST-0374,Evelyn Clark,Consumer,1,California,San Diego
+CUST-0375,Emma Hernandez,Corporate,3,Minnesota,Minneapolis
+CUST-0376,Ananya Wilson,Consumer,2,New York,New York City
+CUST-0377,Isabella Perez,Consumer,3,Indiana,Indianapolis
+CUST-0378,Logan Lopez,Consumer,4,Florida,Tampa
+CUST-0379,Daniel Rodriguez,Corporate,4,Florida,Tampa
+CUST-0380,Ananya Perez,Consumer,4,Florida,Tampa
+CUST-0381,Nora Robinson,Home Office,3,Texas,Dallas
+CUST-0382,Aria Hernandez,Corporate,1,California,Los Angeles
+CUST-0383,Ananya Johnson,Consumer,4,Georgia,Atlanta
+CUST-0384,Nora Davis,Consumer,3,Indiana,Indianapolis
+CUST-0385,Chloe Johnson,Corporate,2,Virginia,Richmond
+CUST-0386,Ananya Sanchez,Consumer,2,New York,New York City
+CUST-0387,Lucas Davis,Consumer,2,New Jersey,Newark
+CUST-0388,Logan Johnson,Corporate,2,Massachusetts,Boston
+CUST-0389,Aiden Clark,Consumer,4,North Carolina,Charlotte
+CUST-0390,Olivia Robinson,Consumer,2,Pennsylvania,Philadelphia
+CUST-0391,Olivia Miller,Home Office,1,California,San Francisco
+CUST-0392,Chloe Thomas,Consumer,2,New York,New York City
+CUST-0393,Harper Perez,Consumer,1,Arizona,Phoenix
+CUST-0394,Daniel Clark,Consumer,4,Georgia,Atlanta
+CUST-0395,Henry Anderson,Corporate,1,California,San Diego
+CUST-0396,Olivia Moore,Consumer,4,Louisiana,New Orleans
+CUST-0397,Liam Lewis,Corporate,3,Texas,Houston
+CUST-0398,Emma Patel,Consumer,2,Virginia,Richmond
+CUST-0399,Emma Jackson,Home Office,1,California,Los Angeles
+CUST-0400,Ethan Rodriguez,Corporate,3,Texas,Houston
+CUST-0401,Jack Lewis,Consumer,1,California,San Francisco
+CUST-0402,Nora Williams,Corporate,4,North Carolina,Charlotte
+CUST-0403,Henry Patel,Corporate,4,Louisiana,New Orleans
+CUST-0404,Mia Thomas,Consumer,3,Texas,Houston
+CUST-0405,Isabella Chen,Home Office,3,Indiana,Indianapolis
+CUST-0406,Evelyn Moore,Consumer,4,Tennessee,Nashville
+CUST-0407,Amelia Miller,Consumer,4,North Carolina,Charlotte
+CUST-0408,Nora Robinson,Consumer,4,Georgia,Atlanta
+CUST-0409,Henry Patel,Corporate,3,Texas,Houston
+CUST-0410,Chloe Rodriguez,Consumer,2,New York,New York City
+CUST-0411,Chloe Sanchez,Consumer,1,Arizona,Phoenix
+CUST-0412,Aiden Martinez,Home Office,1,California,San Francisco
+CUST-0413,Evelyn Williams,Consumer,2,New Jersey,Newark
+CUST-0414,Evelyn Ramirez,Consumer,4,Florida,Tampa
+CUST-0415,Chloe Clark,Consumer,2,Massachusetts,Boston
+CUST-0416,Mason Martinez,Consumer,2,Virginia,Richmond
+CUST-0417,Chloe Rodriguez,Home Office,4,Florida,Tampa
+CUST-0418,Elijah Anderson,Corporate,4,Florida,Tampa
+CUST-0419,Emma Rodriguez,Home Office,4,North Carolina,Charlotte
+CUST-0420,Aiden White,Consumer,2,New Jersey,Newark
+CUST-0421,Abigail Taylor,Home Office,4,Florida,Miami
+CUST-0422,Ethan Perez,Consumer,1,California,Los Angeles
+CUST-0423,Benjamin Thompson,Consumer,3,Texas,Dallas
+CUST-0424,Elijah Harris,Consumer,3,Michigan,Detroit
+CUST-0425,Benjamin Rodriguez,Consumer,4,Louisiana,New Orleans
+CUST-0426,Amelia Walker,Home Office,2,New Jersey,Newark
+CUST-0427,Liam Young,Consumer,3,Michigan,Detroit
+CUST-0428,Henry Thomas,Consumer,4,Georgia,Atlanta
+CUST-0429,Ethan Wilson,Corporate,3,Texas,Dallas
+CUST-0430,Rohan Hernandez,Consumer,1,California,Los Angeles
+CUST-0431,Olivia Wilson,Consumer,1,Washington,Seattle
+CUST-0432,Ethan Patel,Consumer,1,Washington,Seattle
+CUST-0433,Ava Johnson,Corporate,2,Massachusetts,Boston
+CUST-0434,Amelia Garcia,Consumer,1,California,San Francisco
+CUST-0435,Rohan Taylor,Consumer,2,Pennsylvania,Philadelphia
+CUST-0436,Elijah Hernandez,Corporate,3,Michigan,Detroit
+CUST-0437,Benjamin White,Corporate,1,California,San Diego
+CUST-0438,Evelyn Davis,Corporate,2,New Jersey,Newark
+CUST-0439,Emma Patel,Corporate,2,New Jersey,Newark
+CUST-0440,Ava Lee,Consumer,4,Georgia,Atlanta
+CUST-0441,Rohan Sanchez,Corporate,4,North Carolina,Charlotte
+CUST-0442,Benjamin Johnson,Corporate,2,Pennsylvania,Philadelphia
+CUST-0443,Elijah Jackson,Consumer,4,Louisiana,New Orleans
+CUST-0444,Amelia Walker,Consumer,1,Washington,Seattle
+CUST-0445,Lucas Walker,Corporate,3,Texas,Houston
+CUST-0446,Evelyn Jackson,Consumer,1,California,San Diego
+CUST-0447,Jack Taylor,Home Office,1,California,Los Angeles
+CUST-0448,Ananya Davis,Home Office,2,New Jersey,Newark
+CUST-0449,Liam Garcia,Corporate,2,Ohio,Columbus
+CUST-0450,Sebastian Miller,Corporate,1,California,San Francisco
+CUST-0451,Aria Lopez,Corporate,4,Tennessee,Nashville
+CUST-0452,Logan Taylor,Consumer,2,Massachusetts,Boston
+CUST-0453,Ava Perez,Consumer,2,Pennsylvania,Philadelphia
+CUST-0454,Henry Lee,Corporate,3,Texas,Houston
+CUST-0455,Evelyn Thompson,Corporate,4,Louisiana,New Orleans
+CUST-0456,Evelyn Sanchez,Home Office,4,Florida,Tampa
+CUST-0457,Chloe Taylor,Corporate,2,New York,New York City
+CUST-0458,Chloe Lopez,Consumer,4,Georgia,Atlanta
+CUST-0459,Lucas Ramirez,Consumer,2,New Jersey,Newark
+CUST-0460,Logan Chen,Consumer,3,Illinois,Chicago
+CUST-0461,Isabella Moore,Consumer,4,Florida,Miami
+CUST-0462,Elijah Martin,Consumer,1,California,San Diego
+CUST-0463,Henry Hernandez,Consumer,3,Michigan,Detroit
+CUST-0464,Mia Johnson,Consumer,4,Tennessee,Nashville
+CUST-0465,Sebastian Rodriguez,Consumer,3,Illinois,Chicago
+CUST-0466,Aria Patel,Consumer,4,Louisiana,New Orleans
+CUST-0467,Amelia Robinson,Consumer,3,Illinois,Chicago
+CUST-0468,Sophia Johnson,Home Office,1,California,Los Angeles
+CUST-0469,Abigail White,Consumer,4,Tennessee,Nashville
+CUST-0470,Elijah Sanchez,Consumer,1,California,San Francisco
+CUST-0471,Elijah Rodriguez,Home Office,4,Georgia,Atlanta
+CUST-0472,Evelyn Patel,Corporate,1,Oregon,Portland
+CUST-0473,Rohan Ramirez,Corporate,1,Washington,Seattle
+CUST-0474,Aria Patel,Consumer,4,Tennessee,Nashville
+CUST-0475,Harper Miller,Corporate,1,California,Los Angeles
+CUST-0476,Isabella Davis,Consumer,1,Washington,Seattle
+CUST-0477,Isabella White,Corporate,2,Virginia,Richmond
+CUST-0478,Henry Martinez,Corporate,2,New Jersey,Newark
+CUST-0479,Amelia Lewis,Consumer,1,Washington,Seattle
+CUST-0480,Isabella Wilson,Corporate,3,Illinois,Chicago
+CUST-0481,Aria Miller,Home Office,3,Texas,Houston
+CUST-0482,Noah Martin,Consumer,3,Michigan,Detroit
+CUST-0483,Lucas Young,Home Office,4,North Carolina,Charlotte
+CUST-0484,Isabella Anderson,Consumer,2,New York,New York City
+CUST-0485,Olivia Chen,Home Office,2,New Jersey,Newark
+CUST-0486,Jack Perez,Home Office,3,Indiana,Indianapolis
+CUST-0487,Benjamin Martin,Home Office,2,Virginia,Richmond
+CUST-0488,Evelyn Thomas,Consumer,1,California,San Diego
+CUST-0489,Lucas Hernandez,Consumer,4,Florida,Miami
+CUST-0490,Elijah Jackson,Consumer,3,Michigan,Detroit
+CUST-0491,Benjamin White,Consumer,2,Virginia,Richmond
+CUST-0492,Evelyn Martin,Consumer,2,Virginia,Richmond
+CUST-0493,Jack Wilson,Corporate,2,Pennsylvania,Philadelphia
+CUST-0494,Zoe White,Corporate,1,California,Los Angeles
+CUST-0495,Chloe Harris,Consumer,2,Virginia,Richmond
+CUST-0496,Jack Harris,Corporate,2,New Jersey,Newark
+CUST-0497,Evelyn Patel,Consumer,4,North Carolina,Charlotte
+CUST-0498,Logan Rodriguez,Corporate,1,California,Los Angeles
+CUST-0499,Sophia Martin,Consumer,1,California,San Francisco
+CUST-0500,Abigail Hernandez,Home Office,4,North Carolina,Charlotte
+CUST-0501,Olivia Taylor,Consumer,1,Arizona,Phoenix
+CUST-0502,Nora Garcia,Corporate,4,Georgia,Atlanta
+CUST-0503,Zoe Anderson,Consumer,4,Florida,Miami
+CUST-0504,Rohan Garcia,Corporate,1,Arizona,Phoenix
+CUST-0505,Benjamin Martin,Corporate,2,New Jersey,Newark
+CUST-0506,Liam Lee,Home Office,2,New Jersey,Newark
+CUST-0507,Benjamin Taylor,Home Office,1,Washington,Seattle
+CUST-0508,Elijah Hernandez,Consumer,4,Florida,Tampa
+CUST-0509,Jack Martinez,Corporate,1,Oregon,Portland
+CUST-0510,Emma Chen,Home Office,2,Pennsylvania,Philadelphia
+CUST-0511,Jack Harris,Consumer,1,California,San Francisco
+CUST-0512,Liam Anderson,Home Office,4,Georgia,Atlanta
+CUST-0513,Sebastian Jackson,Consumer,2,New York,New York City
+CUST-0514,Evelyn Ramirez,Corporate,1,Oregon,Portland
+CUST-0515,Abigail Thompson,Consumer,3,Texas,Dallas
+CUST-0516,Elijah Williams,Consumer,2,New York,New York City
+CUST-0517,Lucas Davis,Corporate,2,Massachusetts,Boston
+CUST-0518,Isabella Garcia,Home Office,4,Georgia,Atlanta
+CUST-0519,Sophia Lewis,Consumer,3,Texas,Houston
+CUST-0520,Abigail Rodriguez,Consumer,4,Florida,Miami
+CUST-0521,Aiden Thomas,Consumer,1,California,San Diego
+CUST-0522,Harper Davis,Home Office,2,Ohio,Columbus
+CUST-0523,Aria Miller,Corporate,4,Tennessee,Nashville
+CUST-0524,Lucas Lewis,Consumer,4,Florida,Miami
+CUST-0525,Rohan Sanchez,Home Office,3,Illinois,Chicago
+CUST-0526,Ananya Thompson,Corporate,4,Georgia,Atlanta
+CUST-0527,Chloe Patel,Corporate,4,North Carolina,Charlotte
+CUST-0528,Mason Clark,Home Office,3,Texas,Dallas
+CUST-0529,Mia Thompson,Consumer,4,Florida,Miami
+CUST-0530,Harper Walker,Corporate,1,Washington,Seattle
+CUST-0531,Rohan Wilson,Corporate,2,Massachusetts,Boston
+CUST-0532,Zoe Jackson,Consumer,3,Michigan,Detroit
+CUST-0533,Emma Walker,Corporate,3,Minnesota,Minneapolis
+CUST-0534,Sebastian Martin,Corporate,3,Texas,Dallas
+CUST-0535,Noah Wilson,Corporate,4,Louisiana,New Orleans
+CUST-0536,Ethan Anderson,Consumer,1,California,Los Angeles
+CUST-0537,Ethan Perez,Corporate,2,New York,New York City
+CUST-0538,Liam Garcia,Consumer,1,California,San Diego
+CUST-0539,Jack White,Consumer,3,Texas,Houston
+CUST-0540,Evelyn Walker,Corporate,4,Georgia,Atlanta
+CUST-0541,Noah Hernandez,Consumer,3,Texas,Dallas
+CUST-0542,Nora Miller,Corporate,4,Florida,Miami
+CUST-0543,Daniel Robinson,Corporate,1,Arizona,Phoenix
+CUST-0544,Olivia Clark,Corporate,1,California,San Diego
+CUST-0545,Benjamin Perez,Consumer,4,Florida,Miami
+CUST-0546,Lucas Garcia,Corporate,4,Florida,Tampa
+CUST-0547,Jack Harris,Consumer,2,Virginia,Richmond
+CUST-0548,Benjamin Walker,Consumer,1,California,Los Angeles
+CUST-0549,Liam Martin,Consumer,3,Minnesota,Minneapolis
+CUST-0550,Chloe Lee,Corporate,4,Tennessee,Nashville
+CUST-0551,Lucas Young,Home Office,1,California,San Francisco
+CUST-0552,Ananya White,Consumer,1,Arizona,Phoenix
+CUST-0553,Mia Rodriguez,Consumer,4,Tennessee,Nashville
+CUST-0554,Isabella Patel,Consumer,1,Washington,Seattle
+CUST-0555,Mason Taylor,Consumer,4,Florida,Miami
+CUST-0556,Nora Lewis,Home Office,4,Florida,Miami
+CUST-0557,Jack Lopez,Home Office,4,Louisiana,New Orleans
+CUST-0558,Aiden Wilson,Consumer,4,Louisiana,New Orleans
+CUST-0559,Evelyn Thomas,Corporate,1,Arizona,Phoenix
+CUST-0560,Emma Thompson,Home Office,4,North Carolina,Charlotte
+CUST-0561,Logan Wilson,Consumer,2,Pennsylvania,Philadelphia
+CUST-0562,Daniel Perez,Home Office,1,Colorado,Denver
+CUST-0563,Henry Davis,Corporate,2,New York,New York City
+CUST-0564,Benjamin Thomas,Consumer,4,Louisiana,New Orleans
+CUST-0565,Lucas Moore,Corporate,3,Illinois,Chicago
+CUST-0566,Henry Patel,Consumer,4,North Carolina,Charlotte
+CUST-0567,Evelyn Moore,Consumer,3,Michigan,Detroit
+CUST-0568,Lucas Miller,Consumer,2,Massachusetts,Boston
+CUST-0569,Aiden Martin,Consumer,2,Pennsylvania,Philadelphia
+CUST-0570,James Anderson,Corporate,3,Indiana,Indianapolis
+CUST-0571,Benjamin Miller,Home Office,3,Illinois,Chicago
+CUST-0572,Zoe Anderson,Home Office,2,Massachusetts,Boston
+CUST-0573,Rohan Thompson,Corporate,1,Oregon,Portland
+CUST-0574,Amelia Lewis,Corporate,2,New York,New York City
+CUST-0575,Abigail Harris,Corporate,2,New Jersey,Newark
+CUST-0576,Abigail Walker,Home Office,1,Washington,Seattle
+CUST-0577,Evelyn Chen,Consumer,1,California,Los Angeles
+CUST-0578,Henry Garcia,Consumer,2,Ohio,Columbus
+CUST-0579,Elijah Moore,Corporate,1,California,San Francisco
+CUST-0580,Isabella Anderson,Consumer,2,Pennsylvania,Philadelphia
+CUST-0581,Aria Rodriguez,Consumer,3,Michigan,Detroit
+CUST-0582,Henry Miller,Corporate,3,Minnesota,Minneapolis
+CUST-0583,Evelyn Martinez,Consumer,1,Arizona,Phoenix
+CUST-0584,Mason Davis,Home Office,2,Pennsylvania,Philadelphia
+CUST-0585,Elijah Williams,Consumer,2,New York,New York City
+CUST-0586,Aria White,Consumer,3,Illinois,Chicago
+CUST-0587,Mason Martin,Corporate,2,New York,New York City
+CUST-0588,Ethan Hernandez,Consumer,2,Ohio,Columbus
+CUST-0589,Harper Johnson,Corporate,1,California,San Diego
+CUST-0590,Sebastian Thompson,Consumer,1,California,San Francisco
+CUST-0591,Lucas Anderson,Consumer,3,Minnesota,Minneapolis
+CUST-0592,Henry Lewis,Consumer,4,Florida,Tampa
+CUST-0593,Benjamin Anderson,Consumer,1,California,San Diego
+CUST-0594,Chloe Johnson,Consumer,1,Arizona,Phoenix
+CUST-0595,Emma Walker,Corporate,3,Texas,Dallas
+CUST-0596,Olivia Clark,Home Office,3,Texas,Houston
+CUST-0597,Henry Lopez,Home Office,2,Ohio,Columbus
+CUST-0598,Liam Walker,Consumer,2,New York,New York City
+CUST-0599,Olivia Perez,Corporate,3,Texas,Dallas
+CUST-0600,Elijah Rodriguez,Consumer,2,Virginia,Richmond
+CUST-0601,Aria Patel,Consumer,3,Texas,Dallas
+CUST-0602,Benjamin Davis,Consumer,3,Illinois,Chicago
+CUST-0603,Sebastian Taylor,Corporate,1,Arizona,Phoenix
+CUST-0604,Rohan Garcia,Corporate,1,California,Los Angeles
+CUST-0605,Jack Lee,Corporate,2,Ohio,Columbus
+CUST-0606,Evelyn Taylor,Home Office,3,Minnesota,Minneapolis
+CUST-0607,Lucas Robinson,Consumer,3,Texas,Dallas
+CUST-0608,James Martinez,Home Office,2,Massachusetts,Boston
+CUST-0609,Jack Sanchez,Consumer,3,Texas,Dallas
+CUST-0610,Noah Hernandez,Consumer,3,Texas,Houston
+CUST-0611,Elijah Jackson,Consumer,4,Louisiana,New Orleans
+CUST-0612,Henry Johnson,Home Office,1,Washington,Seattle
+CUST-0613,Mia Wilson,Consumer,4,Tennessee,Nashville
+CUST-0614,Logan Thompson,Corporate,2,New York,New York City
+CUST-0615,Harper Lewis,Consumer,2,New York,New York City
+CUST-0616,Amelia Patel,Consumer,1,Oregon,Portland
+CUST-0617,Lucas Davis,Corporate,3,Illinois,Chicago
+CUST-0618,Henry Walker,Consumer,2,Massachusetts,Boston
+CUST-0619,Lucas White,Consumer,1,Washington,Seattle
+CUST-0620,Aiden Lewis,Corporate,1,Oregon,Portland
+CUST-0621,Ava Chen,Consumer,1,California,San Francisco
+CUST-0622,Elijah Lee,Consumer,1,Colorado,Denver
+CUST-0623,Rohan Lopez,Consumer,1,Washington,Seattle
+CUST-0624,Benjamin Thomas,Consumer,3,Minnesota,Minneapolis
+CUST-0625,Daniel Martinez,Home Office,1,California,San Francisco
+CUST-0626,Liam Anderson,Consumer,1,Colorado,Denver
+CUST-0627,Sebastian Sanchez,Consumer,2,New Jersey,Newark
+CUST-0628,Ava White,Consumer,3,Illinois,Chicago
+CUST-0629,Logan Rodriguez,Consumer,2,Ohio,Columbus
+CUST-0630,Abigail Lee,Consumer,3,Michigan,Detroit
+CUST-0631,Ethan Thomas,Home Office,4,Louisiana,New Orleans
+CUST-0632,Emma Lopez,Corporate,1,Arizona,Phoenix
+CUST-0633,Henry Rodriguez,Consumer,1,California,San Diego
+CUST-0634,Amelia Chen,Corporate,3,Michigan,Detroit
+CUST-0635,Isabella Miller,Home Office,4,North Carolina,Charlotte
+CUST-0636,Zoe Young,Corporate,3,Michigan,Detroit
+CUST-0637,Liam Walker,Consumer,4,Florida,Miami
+CUST-0638,Amelia Jackson,Consumer,4,Louisiana,New Orleans
+CUST-0639,Liam Miller,Corporate,4,Florida,Tampa
+CUST-0640,Henry Sanchez,Consumer,1,California,San Diego
+CUST-0641,Ava Moore,Consumer,2,Ohio,Columbus
+CUST-0642,Zoe Jackson,Corporate,2,Virginia,Richmond
+CUST-0643,Benjamin Harris,Consumer,3,Illinois,Chicago
+CUST-0644,Benjamin Lee,Consumer,2,New Jersey,Newark
+CUST-0645,Amelia Thompson,Home Office,2,Virginia,Richmond
+CUST-0646,Zoe Robinson,Consumer,2,Virginia,Richmond
+CUST-0647,James Robinson,Corporate,1,Washington,Seattle
+CUST-0648,Aiden Perez,Corporate,1,Washington,Seattle
+CUST-0649,Emma Robinson,Consumer,3,Indiana,Indianapolis
+CUST-0650,James Thompson,Home Office,2,Massachusetts,Boston
+CUST-0651,Daniel Chen,Home Office,1,Washington,Seattle
+CUST-0652,Lucas Garcia,Consumer,2,Virginia,Richmond
+CUST-0653,Sebastian Miller,Corporate,4,Tennessee,Nashville
+CUST-0654,Daniel Miller,Consumer,3,Texas,Houston
+CUST-0655,Zoe Miller,Corporate,4,Georgia,Atlanta
+CUST-0656,Lucas Hernandez,Consumer,4,Georgia,Atlanta
+CUST-0657,Chloe Robinson,Corporate,3,Minnesota,Minneapolis
+CUST-0658,Evelyn Jackson,Consumer,1,California,Los Angeles
+CUST-0659,Abigail Taylor,Consumer,1,Arizona,Phoenix
+CUST-0660,Ananya Lewis,Corporate,2,Ohio,Columbus
+CUST-0661,Abigail Jackson,Corporate,1,California,San Francisco
+CUST-0662,Aiden Chen,Corporate,2,New Jersey,Newark
+CUST-0663,Mia White,Consumer,1,California,San Diego
+CUST-0664,Lucas White,Consumer,4,Florida,Tampa
+CUST-0665,Liam Chen,Consumer,3,Texas,Houston
+CUST-0666,Liam Lee,Corporate,1,Oregon,Portland
+CUST-0667,Henry Patel,Home Office,3,Michigan,Detroit
+CUST-0668,Ava Ramirez,Home Office,1,California,San Francisco
+CUST-0669,Ananya Taylor,Consumer,2,Massachusetts,Boston
+CUST-0670,Amelia Sanchez,Consumer,2,New York,New York City
+CUST-0671,Daniel Moore,Corporate,4,Louisiana,New Orleans
+CUST-0672,Nora Walker,Consumer,2,New York,New York City
+CUST-0673,Chloe Thomas,Corporate,2,New Jersey,Newark
+CUST-0674,Isabella Harris,Home Office,4,Georgia,Atlanta
+CUST-0675,Ava Johnson,Consumer,4,Florida,Tampa
+CUST-0676,Aria Johnson,Consumer,4,Florida,Tampa
+CUST-0677,Jack Hernandez,Consumer,4,Florida,Tampa
+CUST-0678,Liam Garcia,Corporate,3,Indiana,Indianapolis
+CUST-0679,Liam Sanchez,Corporate,2,New York,New York City
+CUST-0680,Emma Williams,Corporate,2,New Jersey,Newark
+CUST-0681,Liam Thompson,Corporate,3,Minnesota,Minneapolis
+CUST-0682,Abigail Miller,Consumer,1,Oregon,Portland
+CUST-0683,Benjamin Williams,Corporate,3,Michigan,Detroit
+CUST-0684,Chloe Patel,Consumer,4,Florida,Tampa
+CUST-0685,James Anderson,Consumer,3,Indiana,Indianapolis
+CUST-0686,Aiden Taylor,Consumer,3,Texas,Dallas
+CUST-0687,Isabella Martinez,Consumer,3,Indiana,Indianapolis
+CUST-0688,Benjamin Ramirez,Consumer,1,Colorado,Denver
+CUST-0689,Lucas Jackson,Consumer,3,Michigan,Detroit
+CUST-0690,Amelia Clark,Home Office,1,California,Los Angeles
+CUST-0691,Sebastian Williams,Corporate,1,California,San Francisco
+CUST-0692,Liam White,Corporate,3,Illinois,Chicago
+CUST-0693,Benjamin Williams,Corporate,2,New Jersey,Newark
+CUST-0694,Emma White,Home Office,3,Texas,Houston
+CUST-0695,Ava Moore,Corporate,4,Tennessee,Nashville
+CUST-0696,Mason Perez,Consumer,3,Indiana,Indianapolis
+CUST-0697,Noah Wilson,Home Office,2,Massachusetts,Boston
+CUST-0698,Ananya Lee,Home Office,4,North Carolina,Charlotte
+CUST-0699,Rohan Anderson,Home Office,4,Florida,Miami
+CUST-0700,Aiden Martinez,Corporate,2,Virginia,Richmond
+CUST-0701,Ananya Martin,Consumer,4,North Carolina,Charlotte
+CUST-0702,Liam Chen,Home Office,4,Louisiana,New Orleans
+CUST-0703,James White,Consumer,1,Colorado,Denver
+CUST-0704,Zoe Martinez,Consumer,4,Florida,Miami
+CUST-0705,Daniel Lewis,Home Office,1,California,San Francisco
+CUST-0706,Ethan Sanchez,Corporate,3,Illinois,Chicago
+CUST-0707,Henry Lee,Consumer,3,Michigan,Detroit
+CUST-0708,Nora Jackson,Consumer,1,Arizona,Phoenix
+CUST-0709,Nora Taylor,Home Office,1,Oregon,Portland
+CUST-0710,Daniel Perez,Consumer,3,Texas,Houston
+CUST-0711,Isabella Thomas,Corporate,1,California,San Francisco
+CUST-0712,Ava Thompson,Home Office,1,California,Los Angeles
+CUST-0713,Evelyn Thompson,Consumer,2,Virginia,Richmond
+CUST-0714,James White,Corporate,3,Texas,Houston
+CUST-0715,Olivia Thompson,Consumer,2,New York,New York City
+CUST-0716,Sebastian Lee,Consumer,1,California,San Francisco
+CUST-0717,Lucas Patel,Consumer,4,Tennessee,Nashville
+CUST-0718,Nora Thomas,Consumer,2,Massachusetts,Boston
+CUST-0719,Rohan Davis,Corporate,2,Virginia,Richmond
+CUST-0720,Chloe Walker,Consumer,2,Pennsylvania,Philadelphia
+CUST-0721,Evelyn Rodriguez,Corporate,2,New Jersey,Newark
+CUST-0722,Nora Clark,Consumer,4,Louisiana,New Orleans
+CUST-0723,Noah Garcia,Consumer,1,Oregon,Portland
+CUST-0724,Evelyn Harris,Corporate,3,Indiana,Indianapolis
+CUST-0725,Rohan Anderson,Corporate,4,Florida,Miami
+CUST-0726,Liam Wilson,Home Office,4,Florida,Tampa
+CUST-0727,James Johnson,Corporate,4,Tennessee,Nashville
+CUST-0728,Aria Taylor,Corporate,4,Tennessee,Nashville
+CUST-0729,Liam Thomas,Corporate,2,New York,New York City
+CUST-0730,Mason Chen,Consumer,2,Ohio,Columbus
+CUST-0731,Henry Martinez,Consumer,4,North Carolina,Charlotte
+CUST-0732,James Martin,Consumer,2,Virginia,Richmond
+CUST-0733,Noah Patel,Consumer,3,Texas,Dallas
+CUST-0734,Lucas Sanchez,Consumer,1,California,San Francisco
+CUST-0735,Henry Garcia,Consumer,4,Tennessee,Nashville
+CUST-0736,Ananya Patel,Corporate,4,Florida,Miami
+CUST-0737,Mason Taylor,Consumer,4,Florida,Miami
+CUST-0738,Isabella Garcia,Corporate,1,California,San Diego
+CUST-0739,Ananya Garcia,Consumer,3,Texas,Dallas
+CUST-0740,Amelia Anderson,Consumer,2,Pennsylvania,Philadelphia
+CUST-0741,Henry Williams,Consumer,4,Florida,Tampa
+CUST-0742,Nora Clark,Corporate,3,Texas,Houston
+CUST-0743,Aiden Davis,Corporate,3,Indiana,Indianapolis
+CUST-0744,Noah Johnson,Consumer,1,Oregon,Portland
+CUST-0745,Noah Martin,Home Office,4,Georgia,Atlanta
+CUST-0746,Chloe Martin,Consumer,3,Illinois,Chicago
+CUST-0747,James Sanchez,Home Office,2,Virginia,Richmond
+CUST-0748,Chloe Chen,Consumer,4,Georgia,Atlanta
+CUST-0749,Ananya Hernandez,Home Office,2,New York,New York City
+CUST-0750,Daniel Sanchez,Consumer,1,California,San Diego
+CUST-0751,Olivia Martinez,Consumer,1,California,San Francisco
+CUST-0752,Daniel Jackson,Corporate,1,Colorado,Denver
+CUST-0753,Sophia Taylor,Home Office,2,New York,New York City
+CUST-0754,Amelia Sanchez,Consumer,3,Texas,Houston
+CUST-0755,Isabella Walker,Home Office,1,California,Los Angeles
+CUST-0756,Amelia Harris,Home Office,1,Colorado,Denver
+CUST-0757,Sophia Thompson,Consumer,4,North Carolina,Charlotte
+CUST-0758,Mia Davis,Consumer,1,California,Los Angeles
+CUST-0759,Ava Jackson,Consumer,3,Texas,Houston
+CUST-0760,Ananya Robinson,Home Office,3,Indiana,Indianapolis
+CUST-0761,Rohan Thompson,Consumer,4,Tennessee,Nashville
+CUST-0762,Logan Walker,Home Office,2,New Jersey,Newark
+CUST-0763,Benjamin Harris,Consumer,1,Oregon,Portland
+CUST-0764,Noah Rodriguez,Corporate,1,Oregon,Portland
+CUST-0765,Noah Ramirez,Consumer,3,Texas,Dallas
+CUST-0766,Mia Martin,Consumer,4,Louisiana,New Orleans
+CUST-0767,Lucas Rodriguez,Consumer,4,North Carolina,Charlotte
+CUST-0768,Henry Moore,Corporate,3,Indiana,Indianapolis
+CUST-0769,Aiden Chen,Consumer,2,Ohio,Columbus
+CUST-0770,Ethan Miller,Consumer,1,Oregon,Portland
+CUST-0771,Ethan Robinson,Consumer,4,Florida,Miami
+CUST-0772,Emma Davis,Consumer,2,Virginia,Richmond
+CUST-0773,Mason Wilson,Corporate,1,California,Los Angeles
+CUST-0774,Harper Lopez,Consumer,1,California,San Diego
+CUST-0775,Isabella Johnson,Home Office,1,Oregon,Portland
+CUST-0776,Jack Garcia,Corporate,2,New York,New York City
+CUST-0777,Ananya Lee,Corporate,1,Colorado,Denver
+CUST-0778,Lucas Perez,Corporate,2,New York,New York City
+CUST-0779,Harper Taylor,Corporate,3,Michigan,Detroit
+CUST-0780,Liam Williams,Corporate,3,Minnesota,Minneapolis
+CUST-0781,Logan Patel,Consumer,1,Washington,Seattle
+CUST-0782,Henry Wilson,Home Office,3,Illinois,Chicago
+CUST-0783,Olivia Lopez,Corporate,2,New York,New York City
+CUST-0784,Ava Williams,Consumer,1,Arizona,Phoenix
+CUST-0785,Lucas Lopez,Home Office,4,North Carolina,Charlotte
+CUST-0786,Aria Wilson,Corporate,4,Florida,Tampa
+CUST-0787,Ethan Walker,Consumer,1,Arizona,Phoenix
+CUST-0788,Olivia Sanchez,Consumer,2,New York,New York City
+CUST-0789,Mia Lopez,Consumer,2,New Jersey,Newark
+CUST-0790,Benjamin Sanchez,Consumer,2,New York,New York City
+CUST-0791,Sophia Jackson,Corporate,4,Georgia,Atlanta
+CUST-0792,Aiden Rodriguez,Home Office,2,Massachusetts,Boston
+CUST-0793,Liam Lee,Home Office,1,Arizona,Phoenix
+CUST-0794,Zoe Patel,Home Office,4,Florida,Tampa
+CUST-0795,Mia Wilson,Consumer,4,Florida,Tampa
+CUST-0796,Elijah Young,Home Office,3,Texas,Dallas
+CUST-0797,Sophia Martinez,Corporate,1,Oregon,Portland
+CUST-0798,Aria Rodriguez,Home Office,1,Washington,Seattle
+CUST-0799,Olivia Lewis,Corporate,2,Massachusetts,Boston
+CUST-0800,Nora Lee,Consumer,4,Florida,Miami

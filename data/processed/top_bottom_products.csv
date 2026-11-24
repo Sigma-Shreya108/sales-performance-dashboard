@@ -1,0 +1,21 @@
+product_id,sku,product_name,category,sub_category,order_lines,units_sold,net_sales,total_profit,profit_margin_pct,avg_discount_pct,top_profit_rank,bottom_profit_rank,performance_tier
+111,TEC-CO-111,Xerox WorkCentre High-Speed Copier,Technology,Copiers,172,409,896945.00,209877.46,23.40,10.87,1,60,Top 10 Performer
+110,TEC-CO-110,Canon ImageClass Laser Copier,Technology,Copiers,146,349,602837.55,154539.01,25.64,9.49,2,59,Top 10 Performer
+117,TEC-LP-117,"ThinkBook Pro 14"" Workstation",Technology,Laptops,179,430,507714.15,102914.74,20.27,9.13,3,58,Top 10 Performer
+118,TEC-LP-118,"ZenAir Ultrabook 13""",Technology,Laptops,160,393,391958.35,82949.83,21.16,8.66,4,57,Top 10 Performer
+203,FUR-CH-203,Steelcase Lumbar Studio Chair,Furniture,Chairs,171,440,279967.50,63222.43,22.58,8.89,5,56,Top 10 Performer
+101,TEC-PH-101,Apex Pro Smartphone 256GB,Technology,Phones,164,392,300588.45,61244.15,20.37,9.45,6,55,Top 10 Performer
+112,TEC-CO-112,Brother Compact Color Multifunction,Technology,Copiers,160,389,236606.00,54410.76,23.00,10.25,7,54,Top 10 Performer
+102,TEC-PH-102,Nova 5G Business Handset,Technology,Phones,173,396,219356.00,40673.33,18.54,10.78,8,53,Top 10 Performer
+115,TEC-MA-115,Zebra Thermal Label Press,Technology,Machines,164,391,190539.00,38394.32,20.15,9.57,9,52,Top 10 Performer
+104,TEC-PH-104,PixelLite Enterprise Mobile,Technology,Phones,169,365,166666.00,37326.50,22.40,8.93,10,51,Top 10 Performer
+303,OFF-BI-303,GBC CombBind Electric Punch,Office Supplies,Binders,175,413,82415.00,-23911.63,-29.01,25.26,51,10,Bottom 10 Performer
+218,FUR-TA-218,Balt Folding Utility Table,Furniture,Tables,167,390,92008.00,-29048.40,-31.57,24.01,52,9,Bottom 10 Performer
+209,FUR-BO-209,Bush Somerset 5-Shelf Bookcase,Furniture,Bookcases,182,454,134667.00,-42832.54,-31.81,23.63,53,8,Bottom 10 Performer
+207,FUR-TA-207,Bevis Round Oak Bistro Table,Furniture,Tables,167,398,141174.00,-42871.08,-30.37,23.47,54,7,Bottom 10 Performer
+206,FUR-TA-206,Bretford Rectangular Training Table,Furniture,Tables,153,364,151902.00,-45654.00,-30.05,22.42,55,6,Bottom 10 Performer
+210,FUR-BO-210,O'Sullivan Cherry Lateral Bookcase,Furniture,Bookcases,186,455,163445.00,-57056.23,-34.91,25.22,56,5,Bottom 10 Performer
+205,FUR-TA-205,Chromcraft Oval Conference Table,Furniture,Tables,157,358,216840.00,-64848.11,-29.91,22.68,57,4,Bottom 10 Performer
+114,TEC-MA-114,Lexmark Enterprise Duplex Printer,Technology,Machines,181,424,296608.00,-79255.00,-26.72,24.70,58,3,Bottom 10 Performer
+116,TEC-MA-116,Epson Wide-Format Plotter,Technology,Machines,204,519,536402.00,-132756.15,-24.75,23.63,59,2,Bottom 10 Performer
+113,TEC-MA-113,Cubify 3D Industrial Printer,Technology,Machines,169,377,459072.90,-136876.26,-29.82,23.67,60,1,Bottom 10 Performer

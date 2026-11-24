@@ -1,0 +1,2 @@
+total_orders,total_order_lines,active_customers,active_skus,min_order_date,max_order_date,total_units_sold,total_gross_sales,total_discount_given,total_net_sales,total_cogs,total_shipping_cost,total_profit,profit_margin_pct,avg_discount_pct,avg_order_value,loss_making_lines,loss_line_pct
+5196,10000,799,60,2023-01-01,2025-12-31,23963,9958052.00,1412350.75,8545701.25,7346729.00,485078.85,713893.40,8.35,12.93,1644.67,1993,19.93

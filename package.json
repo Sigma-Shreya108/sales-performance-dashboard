@@ -1,0 +1,13 @@
+{
+  "name": "sales-performance-dashboard",
+  "version": "1.0.0",
+  "description": "End-to-end Retail Sales Performance Dashboard using MySQL 8.0, Power BI (DAX, Power Query M, PBIP), Excel, and an interactive web BI dashboard analyzing 10,000 retail order records.",
+  "scripts": {
+    "generate-data": "node scripts/generate_dataset.js",
+    "build-excel": "node scripts/build_excel_workbook.js",
+    "serve-dashboard": "node scripts/serve_dashboard.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}

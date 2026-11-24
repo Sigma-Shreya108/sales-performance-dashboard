@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retail Sales Performance Dashboard | MySQL • Power BI • Excel</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-title">
+      <h1>Retail Sales Performance &amp; Margin Diagnostic Dashboard</h1>
+      <p>10,000 Retail Order Lines (2023–2025) &bull; Backed by MySQL 8.0, Power BI DAX &amp; Excel</p>
+    </div>
+    <div class="topbar-actions">
+      <span class="badge-pill" id="recordCountBadge">Loading 10,000 records...</span>
+      <button class="btn btn-teal" id="exportCsvBtn">Export Filtered CSV</button>
+      <button class="btn btn-light" id="resetFiltersBtn">Reset Slicers</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Interactive Slicers -->
+    <section class="slicers-panel" aria-label="Dashboard Slicers">
+      <div class="slicer-group">
+        <label for="slicerYear">Order Year</label>
+        <select id="slicerYear">
+          <option value="ALL">All Years (2023–2025)</option>
+          <option value="2023">2023</option>
+          <option value="2024">2024</option>
+          <option value="2025">2025</option>
+        </select>
+      </div>
+      <div class="slicer-group">
+        <label for="slicerRegion">Region</label>
+        <select id="slicerRegion">
+          <option value="ALL">All Regions</option>
+          <option value="West">West</option>
+          <option value="East">East</option>
+          <option value="Central">Central</option>
+          <option value="South">South</option>
+        </select>
+      </div>
+      <div class="slicer-group">
+        <label for="slicerCategory">Category</label>
+        <select id="slicerCategory">
+          <option value="ALL">All Categories</option>
+          <option value="Technology">Technology</option>
+          <option value="Furniture">Furniture</option>
+          <option value="Office Supplies">Office Supplies</option>
+        </select>
+      </div>
+      <div class="slicer-group">
+        <label for="slicerSegment">Customer Segment</label>
+        <select id="slicerSegment">
+          <option value="ALL">All Segments</option>
+          <option value="Consumer">Consumer</option>
+          <option value="Corporate">Corporate</option>
+          <option value="Home Office">Home Office</option>
+        </select>
+      </div>
+      <div class="slicer-group">
+        <label for="slicerDiscount">Discount Band</label>
+        <select id="slicerDiscount">
+          <option value="ALL">All Discount Bands</option>
+          <option value="0% (No Discount)">0% (No Discount)</option>
+          <option value="1-10% (Low)">1-10% (Low)</option>
+          <option value="11-20% (Moderate)">11-20% (Moderate)</option>
+          <option value="21-30% (High)">21-30% (High)</option>
+          <option value="31%+ (Deep Promo)">31%+ (Deep Promo)</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- KPI Cards -->
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Total Net Sales</div>
+        <div class="kpi-value" id="kpiNetSales">—</div>
+        <div class="kpi-sub" id="kpiGrossSub">—</div>
+      </div>
+      <div class="kpi-card green" id="kpiProfitCard">
+        <div class="kpi-label">Total Net Profit</div>
+        <div class="kpi-value" id="kpiProfit">—</div>
+        <div class="kpi-sub" id="kpiOrdersSub">—</div>
+      </div>
+      <div class="kpi-card teal">
+        <div class="kpi-label">Profit Margin %</div>
+        <div class="kpi-value" id="kpiMargin">—</div>
+        <div class="kpi-sub" id="kpiAovSub">—</div>
+      </div>
+      <div class="kpi-card amber">
+        <div class="kpi-label">Avg Discount Rate</div>
+        <div class="kpi-value" id="kpiDiscount">—</div>
+        <div class="kpi-sub" id="kpiDiscountDollars">—</div>
+      </div>
+      <div class="kpi-card red">
+        <div class="kpi-label">Loss-Making SKUs / Lines</div>
+        <div class="kpi-value" id="kpiLossSkus">—</div>
+        <div class="kpi-sub" id="kpiLossLinesSub">—</div>
+      </div>
+    </section>
+
+    <!-- Monthly Trend + Discount Impact -->
+    <section class="grid-wide">
+      <div class="card">
+        <div class="card-header">
+          <h2>Monthly Net Sales &amp; Profit Trend</h2>
+          <span class="sub">Bars = Net Sales ($) &bull; Line = Profit Margin (%)</span>
+        </div>
+        <div class="chart-box" id="monthlyTrendChart"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Discount Band Impact on Profit</h2>
+          <span class="sub">Margin erosion past the 20% promo cliff</span>
+        </div>
+        <div class="chart-box" id="discountImpactChart"></div>
+        <div class="table-wrap" style="margin-top:10px;">
+          <table id="discountTable">
+            <thead>
+              <tr>
+                <th>Band</th>
+                <th class="num">Lines</th>
+                <th class="num">Net Sales</th>
+                <th class="num">Profit</th>
+                <th class="num">Margin %</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top 10 & Bottom 10 Products -->
+    <section class="grid-2">
+      <div class="card">
+        <div class="card-header">
+          <h2>Top 10 Most Profitable Products</h2>
+          <span class="sub">Ranked by Total Net Profit</span>
+        </div>
+        <div class="bar-list" id="topProductsList"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Bottom 10 Products (Profit Drag)</h2>
+          <span class="sub">SKUs driving margin erosion</span>
+        </div>
+        <div class="bar-list" id="bottomProductsList"></div>
+      </div>
+    </section>
+
+    <!-- Region x Category Matrix -->
+    <section class="card" style="margin-bottom: 18px;">
+      <div class="card-header">
+        <h2>Region &times; Category Performance Breakdown</h2>
+        <span class="sub">Includes Regional Target Margin Variance &amp; Avg Discount %</span>
+      </div>
+      <div class="table-wrap">
+        <table id="regionCategoryTable">
+          <thead>
+            <tr>
+              <th>Region</th>
+              <th>Category</th>
+              <th class="num">Orders</th>
+              <th class="num">Units</th>
+              <th class="num">Net Sales</th>
+              <th class="num">Profit</th>
+              <th class="num">Margin %</th>
+              <th class="num">Target %</th>
+              <th class="num">Variance (pts)</th>
+              <th class="num">Avg Disc %</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Flagged Loss-Making Products & Recommendations -->
+    <section class="card">
+      <div class="card-header">
+        <h2>Flagged Loss-Making &amp; At-Risk Products with Recommendations</h2>
+        <span class="sub" id="lossTableCount">Showing negative-profit or &lt;5% margin SKUs in current slice</span>
+      </div>
+      <div class="table-wrap">
+        <table id="lossMakersTable">
+          <thead>
+            <tr>
+              <th>SKU</th>
+              <th>Product Name</th>
+              <th>Category</th>
+              <th class="num">Units</th>
+              <th class="num">Net Sales</th>
+              <th class="num">Total Profit</th>
+              <th class="num">Margin %</th>
+              <th class="num">Avg Disc %</th>
+              <th class="num">Freight %</th>
+              <th>Status</th>
+              <th>Recommended Action</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <p class="footer-note">
+      Sales Performance Dashboard &bull; Data: 10,000 Retail Order Lines &bull; SQL Scripts: <code>sql/</code> &bull; Excel Workbook: <code>excel/Sales_Performance_Analysis.xlsx</code> &bull; Power BI Assets: <code>powerbi/</code>
+    </p>
+  </main>
+
+  <div class="svg-tooltip" id="svgTooltip"></div>
+  <script src="app.js"></script>
+</body>
+</html>

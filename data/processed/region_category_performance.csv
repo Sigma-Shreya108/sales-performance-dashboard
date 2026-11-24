@@ -1,0 +1,13 @@
+region_name,region_manager,category,total_orders,order_lines,total_units,gross_sales,net_sales,total_profit,profit_margin_pct,target_margin_pct,variance_vs_target_pts,avg_discount_pct,category_profit_rank_in_region
+Central,Priya Nair,Technology,585,727,1717,1361319.00,1153482.15,108571.03,9.41,13.00,-3.59,14.25,1
+Central,Priya Nair,Office Supplies,640,823,2033,254294.00,212850.60,23629.93,11.10,13.00,-1.90,14.72,2
+Central,Priya Nair,Furniture,559,671,1598,575375.00,473805.30,-10926.79,-2.31,13.00,-15.31,16.42,3
+East,Marcus Vance,Technology,698,855,2047,1622957.00,1410030.65,153816.33,10.91,15.00,-4.09,11.56,1
+East,Marcus Vance,Office Supplies,664,838,2008,239805.00,209366.40,31813.34,15.20,15.00,0.20,11.44,2
+East,Marcus Vance,Furniture,574,711,1697,609386.00,516865.90,-59.19,-0.01,15.00,-15.01,13.76,3
+South,David Thorne,Technology,683,862,2059,1602000.00,1383009.45,150613.40,10.89,14.00,-3.11,13.11,1
+South,David Thorne,Office Supplies,790,1014,2392,285907.00,247930.65,37583.00,15.16,14.00,1.16,11.85,2
+South,David Thorne,Furniture,651,784,1922,718064.00,598036.85,-14460.63,-2.42,14.00,-16.42,15.34,3
+West,Elena Rostova,Technology,708,896,2133,1690088.00,1483961.00,192307.32,12.96,16.00,-3.04,10.51,1
+West,Elena Rostova,Office Supplies,790,1020,2484,307933.00,270331.80,42473.99,15.71,16.00,-0.29,10.61,2
+West,Elena Rostova,Furniture,648,799,1873,690924.00,586030.50,-1468.33,-0.25,16.00,-16.25,13.69,3
